@@ -1,0 +1,5 @@
+{
+  "name": "カブうらない - 株の占い師",
+  "description": "A web application for stock investors offering mental support and entertainment through daily horoscopes, market sentiment analysis, stock compatibility, and an AI fortune-teller chatbot, strictly avoiding investment advice.",
+  "requestFramePermissions": []
+}
